@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YY株式会社 - 自然と調和するリゾートホテル</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;700&family=Noto+Sans+JP:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        /* カスタムスタイル */
+        body {
+            font-family: 'Noto Sans JP', sans-serif;
+            background-color: rgb(244, 238, 224); /* 温かみのあるベージュ */
+            color: rgb(43, 43, 43); /* ダークグレー */
+        }
+        h1, h2, h3, h4, .font-serif {
+            font-family: 'Cormorant Garamond', serif;
+        }
+        .theme-green {
+            background-color: rgb(79, 111, 82); /* 深い森の緑 */
+        }
+        .theme-text-green {
+            color: rgb(79, 111, 82);
+        }
+        /* ローディングスピナー */
+        .loader {
+            border: 4px solid #f3f3f3;
+            border-top: 4px solid rgb(79, 111, 82);
+            border-radius: 50%;
+            width: 40px;
+            height: 40px;
+            animation: spin 1s linear infinite;
+        }
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+    </style>
+</head>
+<body class="leading-relaxed">
+
+    <!-- ヘッダー -->
+    <header id="header" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <h1 class="text-2xl md:text-3xl font-bold font-serif text-white">YY Hotel & Resort</h1>
+            <nav class="hidden md:flex space-x-8">
+                <a href="#concept" class="text-white hover:text-gray-200">コンセプト</a>
+                <a href="#menu" class="text-white hover:text-gray-200">おもてなし</a>
+                <a href="#gallery" class="text-white hover:text-gray-200">ギャラリー</a>
+                <a href="#faq" class="text-white hover:text-gray-200">よくある質問</a>
+                <a href="#info" class="text-white hover:text-gray-200">店舗情報</a>
+            </nav>
+            <button id="mobile-menu-button" class="md:hidden text-white focus:outline-none">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </button>
+        </div>
+        <!-- モバイルメニュー -->
+        <div id="mobile-menu" class="hidden md:hidden bg-black bg-opacity-50">
+            <a href="#concept" class="block text-white text-center py-2">コンセプト</a>
+            <a href="#menu" class="block text-white text-center py-2">おもてなし</a>
+            <a href="#gallery" class="block text-white text-center py-2">ギャラリー</a>
+            <a href="#faq" class="block text-white text-center py-2">よくある質問</a>
+            <a href="#info" class="block text-white text-center py-2">店舗情報</a>
+        </div>
+    </header>
+
+    <!-- ヒーローセクション -->
+    <section id="hero" class="relative h-screen flex items-center justify-center text-white text-center">
+        <div class="absolute inset-0 bg-black opacity-40"></div>
+        <div id="hero-image-container" class="absolute inset-0 w-full h-full bg-gray-400 flex items-center justify-center">
+            <div class="loader"></div>
+        </div>
+        <div class="relative z-10 px-4">
+            <h2 class="text-4xl md:text-6xl font-bold font-serif leading-tight">森に泊まる、星に眠る。</h2>
+            <p class="mt-4 text-lg md:text-2xl">心呼吸する休日を、あなたへ。</p>
+        </div>
+    </section>
+
+    <main>
+        <!-- コンセプトセクション -->
+        <section id="concept" class="py-20">
+            <div class="container mx-auto px-6">
+                <h2 class="text-4xl font-bold text-center mb-12 theme-text-green font-serif">コンセプト</h2>
+                <div class="md:flex md:items-center md:space-x-12">
+                    <div class="md:w-1/2 mb-8 md:mb-0">
+                         <div id="concept-image-container" class="w-full h-80 bg-gray-300 rounded-lg shadow-xl flex items-center justify-center overflow-hidden">
+                            <div class="loader"></div>
+                        </div>
+                    </div>
+                    <div class="md:w-1/2">
+                        <h3 class="text-2xl font-bold mb-4 theme-text-green">自然に還る、サンクチュアリ</h3>
+                        <p class="text-base">
+                            都会の喧騒を離れ、ありのままの自然に還る場所。<br>
+                            YYホテルは、森の声、風の歌、星の瞬きに包まれる、心と身体を解放するためのサンクチュアリです。<br>
+                            サステナブルな建築と地元の食材を使ったお料理で、自然との一体感を五感で感じていただけます。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- メニューセクション -->
+        <section id="menu" class="theme-green text-white py-20">
+            <div class="container mx-auto px-6">
+                <h2 class="text-4xl font-bold text-center mb-12 font-serif">特別なおもてなし</h2>
+                <div class="grid md:grid-cols-3 gap-12">
+                    <!-- メニュー1 -->
+                    <div class="text-center">
+                        <div id="menu1-image-container" class="w-full h-64 bg-gray-500 rounded-lg shadow-lg mb-4 flex items-center justify-center overflow-hidden">
+                            <div class="loader"></div>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">フォレスト・ダイニング「木漏れ日」</h3>
+                        <p class="text-sm">地元のオーガニック野菜と新鮮な海の幸をふんだんに使ったコース料理。窓一面に広がる森の景色と共にお楽しみください。</p>
+                    </div>
+                    <!-- メニュー2 -->
+                    <div class="text-center">
+                        <div id="menu2-image-container" class="w-full h-64 bg-gray-500 rounded-lg shadow-lg mb-4 flex items-center justify-center overflow-hidden">
+                            <div class="loader"></div>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">天空のプライベートスパ「月読」</h3>
+                        <p class="text-sm">満点の星空を眺めながら、天然温泉に浸かる贅沢な時間。アロマオイルトリートメントで心身ともにリフレッシュできます。</p>
+                    </div>
+                    <!-- メニュー3 -->
+                    <div class="text-center">
+                        <div id="menu3-image-container" class="w-full h-64 bg-gray-500 rounded-lg shadow-lg mb-4 flex items-center justify-center overflow-hidden">
+                             <div class="loader"></div>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">早朝ネイチャーガイドツアー</h3>
+                        <p class="text-sm">専属ガイドと共に、朝霧に包まれた神秘的な森を散策。野鳥のさえずりや木々の香りに癒される特別な体験です。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ギャラリーセクション -->
+        <section id="gallery" class="py-20">
+            <div class="container mx-auto px-6">
+                <h2 class="text-4xl font-bold text-center mb-12 theme-text-green font-serif">ギャラリー</h2>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                    <div id="gallery1-image-container" class="w-full h-80 bg-gray-300 rounded-lg shadow-md flex items-center justify-center overflow-hidden">
+                        <div class="loader"></div>
+                    </div>
+                    <div id="gallery2-image-container" class="w-full h-80 bg-gray-300 rounded-lg shadow-md flex items-center justify-center overflow-hidden">
+                        <div class="loader"></div>
+                    </div>
+                    <div id="gallery3-image-container" class="w-full h-80 bg-gray-300 rounded-lg shadow-md flex items-center justify-center overflow-hidden">
+                         <div class="loader"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+         <!-- よくある質問セクション -->
+        <section id="faq" class="py-20 bg-white">
+            <div class="container mx-auto px-6 max-w-3xl">
+                <h2 class="text-4xl font-bold text-center mb-12 theme-text-green font-serif">よくあるご質問</h2>
+                <div class="space-y-4">
+                    <details class="p-4 border rounded-lg">
+                        <summary class="font-bold cursor-pointer">アクセス方法を教えてください。</summary>
+                        <p class="mt-2">JR「〇〇駅」より車で約30分です。駅からの無料送迎バスもございますので、ご予約時にお申し付けください。詳細な地図は店舗情報セクションをご確認ください。</p>
+                    </details>
+                    <details class="p-4 border rounded-lg">
+                        <summary class="font-bold cursor-pointer">アメニティには何がありますか？</summary>
+                        <p class="mt-2">シャンプー、コンディショナー、ボディソープ、歯ブラシ、タオル類のほか、当ホテルオリジナルのオーガニックバスソルトをご用意しております。</p>
+                    </details>
+                    <details class="p-4 border rounded-lg">
+                        <summary class="font-bold cursor-pointer">チェックイン、チェックアウトの時間は？</summary>
+                        <p class="mt-2">チェックインは15:00から、チェックアウトは11:00までとなっております。レイトチェックアウトをご希望の場合は、フロントまでご相談ください。</p>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- 店舗情報セクション -->
+        <section id="info" class="py-20">
+            <div class="container mx-auto px-6">
+                <h2 class="text-4xl font-bold text-center mb-12 theme-text-green font-serif">店舗情報</h2>
+                <div class="md:flex md:space-x-12">
+                    <div class="md:w-1/2 mb-8 md:mb-0">
+                        <h3 class="text-2xl font-bold theme-text-green mb-4">YY Hotel & Resort</h3>
+                        <p><strong>住所:</strong> 静岡県伊東市〇〇 123-45</p>
+                        <p><strong>電話番号:</strong> 0557-00-0000</p>
+                        <p><strong>Email:</strong> info@yy-hotel.example.com</p>
+                        <p><strong>チェックイン/アウト:</strong> 15:00 / 11:00</p>
+                    </div>
+                    <div class="md:w-1/2">
+                         <div class="w-full h-80 bg-gray-300 rounded-lg shadow-md flex items-center justify-center text-gray-500">
+                           <!-- Google Mapsの埋め込み用iframeをここに挿入 -->
+                           <p>Google Map Placeholder</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- フッター -->
+    <footer class="theme-green text-white py-6">
+        <div class="container mx-auto px-6 text-center">
+            <p>&copy; <span id="current-year"></span> YY株式会社. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // 現在の年をフッターに表示
+            document.getElementById('current-year').textContent = new Date().getFullYear();
+
+            // ヘッダーの背景色変更
+            const header = document.getElementById('header');
+            window.addEventListener('scroll', () => {
+                if (window.scrollY > 50) {
+                    header.classList.add('theme-green', 'shadow-lg');
+                } else {
+                    header.classList.remove('theme-green', 'shadow-lg');
+                }
+            });
+
+            // モバイルメニューのトグル
+            const mobileMenuButton = document.getElementById('mobile-menu-button');
+            const mobileMenu = document.getElementById('mobile-menu');
+            mobileMenuButton.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+        });
+
+        // --- AI画像生成 ---
+        const apiKey = ""; // APIキーは空のままにします
+
+        // 生成する画像の情報を配列で管理
+        const imageGenerationQueue = [
+            { 
+                containerId: 'hero-image-container', 
+                prompt: 'A breathtaking wide-angle view of a serene resort hotel nestled in a lush, dense forest. The morning sun filters through the trees, casting a gentle, warm glow. The style should be photorealistic, with a sense of tranquility and luxury.',
+                isBackground: true
+            },
+            { 
+                containerId: 'concept-image-container', 
+                prompt: 'An interior shot of a modern, minimalist hotel lounge. A large window looks out onto a dense forest. Natural light fills the room, which is decorated with natural wood and stone materials. A sense of harmony between architecture and nature. Photorealistic.'
+            },
+            { 
+                containerId: 'menu1-image-container', 
+                prompt: 'An elegant and artistic plate of gourmet cuisine, featuring grilled fish and colorful organic vegetables. The plate is set on a wooden table in a restaurant with a large window overlooking a lush green forest. Soft, natural lighting. Food photography, photorealistic.'
+            },
+            { 
+                containerId: 'menu2-image-container', 
+                prompt: 'A luxurious open-air private onsen (hot spring) on a wooden deck at night. The view is of a stunning, clear starry sky. Steam rises gently from the water. A feeling of ultimate relaxation and serenity. Photorealistic, long exposure style.'
+            },
+            { 
+                containerId: 'menu3-image-container', 
+                prompt: 'A small group of people walking on a trail in a misty, beautiful forest early in the morning. The sun\'s rays are breaking through the fog and trees. The guide is pointing something out. A sense of adventure and connection with nature. Photorealistic.'
+            },
+            {
+                containerId: 'gallery1-image-container',
+                prompt: 'A beautifully designed, modern hotel room with a king-size bed and a large panoramic window showing a stunning view of a mountain range and forest. The morning light fills the room. Clean, luxurious, and peaceful. Interior photography, photorealistic.'
+            },
+            {
+                containerId: 'gallery2-image-container',
+                prompt: 'A close-up shot of a beautifully presented dessert, perhaps a chocolate lava cake with a berry compote, on a dark ceramic plate. The background is a warm, dimly lit, high-end restaurant. A glass of red wine is nearby. Food photography, shallow depth of field, photorealistic.'
+            },
+            {
+                containerId: 'gallery3-image-container',
+                prompt: 'A cozy and elegant hotel lounge with a modern fireplace. Comfortable armchairs are arranged around it. It\'s evening, and the fire is lit, creating a warm and inviting atmosphere. Large windows show the dark forest outside. Interior photography, photorealistic.'
+            }
+        ];
+
+        // APIを呼び出して画像を生成する関数
+        async function generateImage(prompt) {
+             const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-image-preview:generateContent?key=${apiKey}`;
+             const payload = {
+                  contents: [{
+                      parts: [{ text: prompt }]
+                  }],
+                  generationConfig: {
+                      responseModalities: ['TEXT', 'IMAGE']
+                  },
+              };
+
+            try {
+                const response = await fetch(apiUrl, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(payload)
+                });
+                
+                if (!response.ok) {
+                    throw new Error(`HTTP error! status: ${response.status}`);
+                }
+
+                const result = await response.json();
+                const base64Data = result?.candidates?.[0]?.content?.parts?.find(p => p.inlineData)?.inlineData?.data;
+
+                if (!base64Data) {
+                    throw new Error('No image data found in response.');
+                }
+                return `data:image/png;base64,${base64Data}`;
+            } catch (error) {
+                console.error('Error generating image:', error);
+                return null; // エラー時はnullを返す
+            }
+        }
+
+        // 画像を1枚ずつ順番に生成・表示する関数
+        async function processImageGenerationQueue() {
+            for (const item of imageGenerationQueue) {
+                const imageUrl = await generateImage(item.prompt);
+                const container = document.getElementById(item.containerId);
+                
+                if (container && imageUrl) {
+                    // ローダーを削除
+                    container.innerHTML = ''; 
+                    
+                    if (item.isBackground) {
+                        // 背景画像として設定
+                        container.style.backgroundImage = `url(${imageUrl})`;
+                        container.style.backgroundSize = 'cover';
+                        container.style.backgroundPosition = 'center';
+                    } else {
+                        // img要素として追加
+                        const img = document.createElement('img');
+                        img.src = imageUrl;
+                        img.alt = item.prompt.substring(0, 50); // altテキストを設定
+                        img.className = 'w-full h-full object-cover';
+                        container.appendChild(img);
+                    }
+                } else if (container) {
+                    // エラー時の表示
+                    container.innerHTML = '<p class="text-red-500">画像の読み込みに失敗しました。</p>';
+                }
+            }
+        }
+
+        // ページの読み込み完了後、画像生成を開始
+        window.addEventListener('load', processImageGenerationQueue);
+    </script>
+</body>
+</html>
